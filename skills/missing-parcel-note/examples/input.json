@@ -1,0 +1,6 @@
+{
+  "records": "Order 5581. Order total 86. Last scan 2026-02-11.",
+  "anchor": "order total",
+  "fact": "order 5581",
+  "draft": "Order 5581 never arrived. The order total was 86. The last scan was 2026-02-11."
+}
